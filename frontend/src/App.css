@@ -1,0 +1,87 @@
+/* background utama */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e6f0ff;
+}
+
+/* container utama */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* judul */
+.title {
+  margin-top: 40px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* card putih */
+.card {
+  background: white;
+  margin: 40px 0;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* gambar */
+.image {
+  width: 260px;
+}
+
+/* tombol */
+.button-group {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-green {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.btn-blue {
+  background-color: #2196F3;
+  color: white;
+}
+
+.btn-purple {
+  background-color: #9C27B0;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.input-box {
+  width: 400px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.result-layout {
+  display: flex;
+  gap: 40px;
+  margin: 40px 0;
+}
+
+.info-box {
+  width: 300px;
+  padding: 20px;
+}
